@@ -1,0 +1,25 @@
+Locker 1 (10 l): free
+Locker 2 (20 l): free
+Locker 3 (20 l): free
+Locker 4 (30 l): free
+Locker 5 (50 l): free
+Locker 6 (80 l): free
+S1 -> locker 2 (20 l)
+S2 -> locker 5 (50 l)
+S3 -> locker 1 (10 l)
+S4 -> locker 6 (80 l)
+S5 -> locker 3 (20 l)
+S6 -> locker 4 (30 l)
+S2 took the bag from locker 5
+S5 took the bag from locker 3
+S7 -> locker 5 (50 l)
+S8 -> locker 3 (20 l)
+Locker 1 (10 l): S3, bag 5 l, empty 5 l
+Locker 2 (20 l): S1, bag 15 l, empty 5 l
+Locker 3 (20 l): S8, bag 15 l, empty 5 l
+Locker 4 (30 l): S6, bag 5 l, empty 25 l
+Locker 5 (50 l): S7, bag 40 l, empty 10 l
+Locker 6 (80 l): S4, bag 40 l, empty 40 l
+Occupied lockers: 6 of 6
+Free volume: 0 l
+Occupied volume: 210 l (bags 120 l, empty 90 l)

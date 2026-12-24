@@ -1,0 +1,19 @@
+#   | Input                              | Expected                                        | Actual                                          | Result
+----+------------------------------------+-------------------------------------------------+-------------------------------------------------+-------
+1   | put Aliya 15 (normal)              | Aliya -> locker 2 (20 l)                        | Aliya -> locker 2 (20 l)                        | PASS  
+2   | put Aliya 20; put Dias 20 (edge)   | l2(20), l3(20)                                  | l2(20), l3(20)                                  | PASS  
+3   | bag 1->1 l; 100->100 l (edge)      | l1(1), l2(100)                                  | l1(1), l2(100)                                  | PASS  
+4   | put/take Aliya; Nurlan 18 (edge)   | Nurlan -> locker 2 (20 l)                       | Nurlan -> locker 2 (20 l)                       | PASS  
+5   | put Timur 90 (edge: too big)       | Error: no free locker for Timur                 | Error: no free locker for Timur                 | PASS  
+6   | put Aliya 5 twice (invalid)        | Error: Aliya already has a locker               | Error: Aliya already has a locker               | PASS  
+7   | put Erlan 120 (invalid)            | Error: a bag must have 1-100 l                  | Error: a bag must have 1-100 l                  | PASS  
+8   | put Aruzhan 0 (invalid)            | Error: a bag must have 1-100 l                  | Error: a bag must have 1-100 l                  | PASS  
+9   | lockers: 10 0 30 (invalid)         | Error: a locker size must be 1-100              | Error: a locker size must be 1-100              | PASS  
+10  | take Bob (invalid)                 | Error: Bob has no locker                        | Error: Bob has no locker                        | PASS  
+11  | where Dias; where Bob (normal/inv) | Dias: locker 4; Error: Bob has no locker        | Dias: locker 4; Error: Bob has no locker        | PASS  
+12  | put Aliya abc (invalid)            | Error: a bag size must be an integer            | Error: a bag size must be an integer            | PASS  
+13  | foo (invalid command)              | Error: unknown command 'foo'                    | Error: unknown command 'foo'                    | PASS  
+14  | Task 3 report last line (normal)   | Occupied volume: 70 l (bags 58 l, empty 12 l)   | Occupied volume: 70 l (bags 58 l, empty 12 l)   | PASS  
+15  | Task 4 barcode 260710 report       | Occupied volume: 210 l (bags 120 l, empty 90 l) | Occupied volume: 210 l (bags 120 l, empty 90 l) | PASS  
+----+------------------------------------+-------------------------------------------------+-------------------------------------------------+-------
+Total: 15 tests, 15 PASS, 0 FAIL
