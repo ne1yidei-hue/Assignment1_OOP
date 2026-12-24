@@ -40,7 +40,3 @@ status
 report
 exit
 ```
-
-## Report
-
-The formatted submission report (including UML class diagram, screenshots for Tasks 1–3 & 5, Task 4 output for barcode `260710`, Task 3 theory answer, and AI usage note) is saved in [`Assignment1_Report_260710.pdf`](Assignment1_Report_260710.pdf).
