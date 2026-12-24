@@ -10,3 +10,7 @@ out/
 # OS files
 Thumbs.db
 .DS_Store
+
+# Report files kept locally only
+report/report.html
+Assignment1_Report_260710.pdf
